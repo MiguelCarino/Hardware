@@ -120,6 +120,16 @@ runtime (so serve it over http — `python3 -m http.server` locally, or GitHub P
 enhancement only). Shares the Carino navbar (`carino-navbar.js` + `carino-clock.js`) and
 branding with the rest of carino.systems.
 
+## Dependencies per platform
+
+| | Use | Check the data |
+|---|---|---|
+| **Linux** | any current browser | Python 3, standard library only (`tools/validate.py`, `tools/linkcheck.py`, `python3 -m http.server`) |
+| **macOS** | any current browser | Python 3: `brew install python` |
+| **Windows** | any current browser | Python 3: `winget install --id Python.Python.3.13` (then `py` in place of `python3`) |
+
+Fedora and Debian/Ubuntu ship Python 3 already.
+
 ## Notes
 
 - Educational / reference tool, not a diagnostic or inventory system.
