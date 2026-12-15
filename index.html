@@ -34,6 +34,7 @@
        (shared across *.carino.systems) > localStorage > Gold & Black. -->
   <meta name="theme-color" content="#050505" id="carinoThemeColor">
   <script>
+  // @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
   (function () {
     var d = document.documentElement, t = null;
     function pick(v) { return v === 'gold' ? 'gold' : (v === 'color' || v === 'colour') ? 'color' : null; }
@@ -46,6 +47,7 @@
     var meta = document.getElementById('carinoThemeColor');
     if (meta) meta.content = t === 'gold' ? '#050505' : (dark ? '#0e1420' : '#eef3fc');
   })();
+  // @license-end
   </script>
   <link rel="stylesheet" href="fonts/carino-fonts.css">
   <link rel="stylesheet" href="carino-ui.css">
@@ -405,6 +407,7 @@
     <p id="footLine">Runs entirely in your browser. Every entry links to its source.</p>
     <p><span data-i18n-html>OUI = curated ~570-prefix subset; full registry at the <a href="https://standards-oui.ieee.org/" target="_blank" rel="noopener">IEEE RA</a>.</span> <span data-i18n>Only Dell's tag↔code is deterministic; other serial guesses are hints.</span> <span data-i18n>Build prices/models are dated ballparks — confirm warranty on the vendor's site.</span></p>
     <p><a href="https://github.com/MiguelCarino/Hardware/issues" target="_blank" rel="noopener" data-i18n>Report a dead link</a> · <span data-i18n>Related:</span> <a href="https://ping.carino.systems/">Ping</a>, <a href="https://topo.carino.systems/">Topo</a>, <a href="https://netplan.carino.systems/">Netplan</a></p>
+    <p><a href="jslicense.html" rel="jslicense" data-i18n>JavaScript licence information</a></p>
   </div>
 
   <!-- Brand detail: opened from a support card, linkable as #b=<id> -->
@@ -425,6 +428,7 @@
   </dialog>
 
   <script>
+  // @license magnet:?xt=urn:btih:0b31508aeb0634b347b8270c7bee4d411b5d4109&dn=agpl-3.0.txt AGPL-3.0-or-later
   /* ══════════════════════════════════════════════════════════════
      CARINO HARDWARE — MAC decoding + brand directory + build specs
      Self-contained, offline, no dependencies.
@@ -1114,7 +1118,7 @@
     if(dlgB && brandDlg.open) fillBrandDialog(dlgB);
   }
   window.hwRelocalize = hwRelocalize;
-
+  // @license-end
   </script>
 
   <script src="carino-navbar.js" data-app="Hardware" data-repo="Hardware" data-license="AGPL-3.0" defer></script>
